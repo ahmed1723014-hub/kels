@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kelsi 💌</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    background: #fff5f7;
+    color: #4a2030;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .petals-bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0; overflow: hidden;
+  }
+
+  .petal {
+    position: absolute;
+    width: 12px; height: 18px;
+    background: #f4a0b5;
+    border-radius: 50% 50% 50% 0;
+    opacity: 0;
+    animation: fall linear infinite;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(-20px) rotate(0deg); opacity: 0.7; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  .container {
+    position: relative; z-index: 1;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+    text-align: center;
+  }
+
+  .envelope {
+    font-size: 64px;
+    margin-bottom: 16px;
+    animation: float 3s ease-in-out infinite;
+    display: inline-block;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #c0435e;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  h1 em { font-style: italic; color: #e8627e; }
+
+  .subtitle {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c98fa0;
+    margin-bottom: 48px;
+  }
+
+  .letter-card {
+    background: #fff;
+    border: 1px solid #f5c0cc;
+    border-radius: 16px;
+    padding: 40px 36px;
+    margin-bottom: 32px;
+    text-align: left;
+    box-shadow: 0 4px 40px rgba(192, 67, 94, 0.07);
+  }
+
+  .letter-card p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #5a2a38;
+    margin-bottom: 16px;
+  }
+  .letter-card p:last-child { margin-bottom: 0; }
+
+  .signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #c0435e;
+    text-align: right;
+    margin-top: 24px;
+  }
+
+  .promise-section {
+    background: linear-gradient(135deg, #fff0f3 0%, #ffe4eb 100%);
+    border: 1px solid #f5c0cc;
+    border-radius: 16px;
+    padding: 36px;
+    margin-bottom: 32px;
+  }
+
+  .promise-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #c0435e;
+    margin-bottom: 20px;
+  }
+
+  .promise-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+    text-align: left;
+  }
+
+  .promise-dot {
+    width: 8px; height: 8px;
+    background: #e8627e;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 7px;
+  }
+
+  .promise-item span { font-size: 15px; color: #5a2a38; line-height: 1.6; }
+
+  .heart-btn {
+    display: inline-block;
+    background: #e8627e;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 48px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-bottom: 12px;
+  }
+  .heart-btn:hover { background: #c0435e; transform: scale(1.04); }
+
+  .small-note {
+    font-size: 13px;
+    color: #c98fa0;
+    margin-top: 8px;
+  }
+
+  .hearts-burst {
+    display: none;
+    font-size: 32px;
+    margin-top: 16px;
+    animation: popIn 0.4s ease;
+  }
+
+  @keyframes popIn {
+    0% { transform: scale(0); opacity: 0; }
+    70% { transform: scale(1.2); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  .show { display: block; }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #f5c0cc, transparent);
+    margin: 40px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="petals-bg" id="petals"></div>
+
+<div class="container">
+
+  <div class="envelope">💌</div>
+  <h1>For <em>Kelsi</em>,<br>my favorite person</h1>
+  <p class="subtitle">a little something from the heart</p>
+
+  <div class="letter-card">
+    <p>Hey Kelsi 💕</p>
+    <p>I know things aren't perfect between us right now, and I just want you to know I'm genuinely sorry. You matter more to me than I sometimes show, and you deserve someone who makes you feel that every single day.</p>
+    <p>I made this little page because I wanted you to know I'm thinking about you, about us, and about how much I want to make things right. No excuses, just me showing up.</p>
+    <p>You are honestly one of the best things in my life. I don't want to take that for granted.</p>
+    <p class="signature">Yours 🌹</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="promise-section">
+    <h2>What I'm going to do better 🌷</h2>
+    <div class="promise-item"><div class="promise-dot"></div><span>Actually listen, not just wait for my turn to talk</span></div>
+    <div class="promise-item"><div class="promise-dot"></div><span>Show you more often that I appreciate you</span></div>
+    <div class="promise-item"><div class="promise-dot"></div><span>Check in with you, not just when things are easy</span></div>
+    <div class="promise-item"><div class="promise-dot"></div><span>Choose "us" first, more consistently</span></div>
+    <div class="promise-item"><div class="promise-dot"></div><span>Be the partner you actually deserve</span></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <button class="heart-btn" onclick="showHearts()">I forgive you 💗</button>
+  <div class="small-note">press this if you're feeling it 🥺</div>
+  <div class="hearts-burst" id="heartsBurst">
+    🎉💖🌹✨💕🥰🌸💝🎊
+    <br><br>
+    <span style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 20px; color: #c0435e; display: block;">Thank you, Kelsi. I love you. 🌹</span>
+  </div>
+
+</div>
+
+<script>
+  const petalsContainer = document.getElementById('petals');
+  for (let i = 0; i < 18; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (5 + Math.random() * 8) + 's';
+    p.style.animationDelay = (Math.random() * 8) + 's';
+    p.style.width = (8 + Math.random() * 10) + 'px';
+    p.style.height = (12 + Math.random() * 14) + 'px';
+    p.style.background = ['#f4a0b5','#f7bdc8','#fcd6de','#e8627e'][Math.floor(Math.random()*4)];
+    p.style.opacity = 0.6;
+    petalsContainer.appendChild(p);
+  }
+
+  function showHearts() {
+    const burst = document.getElementById('heartsBurst');
+    burst.classList.add('show');
+    document.querySelector('.heart-btn').textContent = '💖 She said yes!!';
+    document.querySelector('.heart-btn').style.background = '#a0354e';
+  }
+</script>
+</body>
+</html>
